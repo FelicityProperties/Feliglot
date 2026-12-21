@@ -15,6 +15,7 @@ import T from "@/components/T";
 import VercelAnalytics from "@/components/VercelAnalytics";
 import { LANGUAGES } from "@/lib/languages";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://feliglot.vercel.app";
 
@@ -88,6 +89,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <HtmlLang />
         <PageviewTracker />
         <VercelAnalytics />
+      <Analytics />
       </body>
     </html>
   );
