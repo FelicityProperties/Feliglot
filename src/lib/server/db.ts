@@ -163,3 +163,19 @@ export async function transaction<T>(fn: (q: <R extends Record<string, unknown>>
     client.release();
   }
 }
+
+// One statement in a read-only transaction that gives up after five seconds. It never creates or upgrades tables.
+export async function readOnly<T extends Record<string, unknown>>(text: string, params: unknown[] = []): Promise<T[]> {
+  const client: PoolClient = await pool().connect();
+  let failed = true;
+  try {
+    await client.query("BEGIN READ ONLY");
+    await client.query("SET LOCAL statement_timeout = '5s'");
+    const res = await client.query(text, params);
+    await client.query("COMMIT");
+    failed = false;
+    return res.rows as T[];
+  } finally {
+    client.release(failed); // after an error the connection is closed instead of reused
+  }
+}

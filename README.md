@@ -58,6 +58,10 @@ the browser sends Do Not Track / Global Privacy Control, and rows older than
 13 months are deleted. Vercel Web Analytics runs alongside, with the same
 opt-out.
 
+`/api/felicity-visits` (`?now=1` for the live count alone) gives visitors and
+page views per Dubai day to the team's own private site and to nobody else
+(`src/lib/server/felicity.ts`; `npm test`). It holds counts only.
+
 The app is installable (manifest, icons, service worker in `public/sw.js`)
 and ready to be wrapped for Google Play — see `docs/PLAY_STORE.md`. The
 design comes from a Lovable design reference (tokens in `src/app/globals.css`,
