@@ -375,5 +375,13 @@
   "account.translate.copy": "Nakili tafsiri",
   "account.translate.copied": "Imenakiliwa",
   "account.translate.notOn": "Tafsiri ya sentensi nzima bado haijawashwa. Vifungu vya maneno kutoka kozi zetu vinaonyeshwa hapa chini vinapolingana.",
-  "account.translate.learnTitle": "Jinsi ya kusema, neno kwa neno"
+  "account.translate.learnTitle": "Jinsi ya kusema, neno kwa neno",
+  "app.chat.label": "Gumzo la AI",
+  "app.chat.hello": "Habari, mimi ni Feli, mwalimu wa AI. Niulize maana ya neno, jinsi ya kusema jambo, au fanya mazoezi nami.",
+  "app.chat.placeholder": "Uliza kuhusu neno au kifungu…",
+  "app.chat.send": "Tuma",
+  "app.chat.close": "Funga gumzo",
+  "app.chat.fresh": "Gumzo jipya",
+  "app.chat.note": "Feli ni AI na anaweza kukosea. Tafadhali usishiriki taarifa binafsi.",
+  "app.chat.error": "Samahani, siwezi kujibu sasa. Tafadhali jaribu tena baadaye."
 }

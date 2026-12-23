@@ -429,5 +429,13 @@
   "account.translate.copy": "Cóipeáil an t-aistriúchán",
   "account.translate.copied": "Cóipeáilte",
   "account.translate.notOn": "Níl aistriúchán abairtí iomlána curtha ar siúl fós. Taispeántar frásaí ónár gcúrsaí thíos nuair a mheaitseálann siad.",
-  "account.translate.learnTitle": "Conas é a rá, focal ar fhocal"
+  "account.translate.learnTitle": "Conas é a rá, focal ar fhocal",
+  "app.chat.label": "Comhrá AI",
+  "app.chat.hello": "Dia duit, is mise Feli, teagascóir AI. Fiafraigh díom cad is brí le focal, conas rud a rá, nó déan cleachtadh liom.",
+  "app.chat.placeholder": "Cuir ceist faoi fhocal nó frása…",
+  "app.chat.send": "Seol",
+  "app.chat.close": "Dún an comhrá",
+  "app.chat.fresh": "Comhrá nua",
+  "app.chat.note": "Is AI é Feli agus féadann sé botúin a dhéanamh. Ná roinn sonraí pearsanta, le do thoil.",
+  "app.chat.error": "Tá brón orm, ní féidir liom freagra a thabhairt anois. Bain triail eile as ar ball."
 }

@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopisha ukuhumusha",
   "account.translate.copied": "Kukopishiwe",
   "account.translate.notOn": "Ukuhumusha umusho ophelele akukavulwa okwamanje. Imishwana evela ezifundweni zethu iboniswa ngezansi uma ifana.",
-  "account.translate.learnTitle": "Indlela yokukusho, igama ngegama"
+  "account.translate.learnTitle": "Indlela yokukusho, igama ngegama",
+  "app.chat.label": "Ingxoxo ye-AI",
+  "app.chat.hello": "Sawubona, nginguFeli, uthisha we-AI. Ngibuze ukuthi igama lisho ukuthini, ukuthi into ishiwo kanjani, noma uzijwayeze nami.",
+  "app.chat.placeholder": "Buza ngegama noma ibinzana…",
+  "app.chat.send": "Thumela",
+  "app.chat.close": "Vala ingxoxo",
+  "app.chat.fresh": "Ingxoxo entsha",
+  "app.chat.note": "UFeli uyi-AI futhi angenza amaphutha. Sicela ungabelani ngemininingwane yakho siqu.",
+  "app.chat.error": "Uxolo, angikwazi ukuphendula manje. Sicela uzame futhi ngemva kwesikhathi."
 }

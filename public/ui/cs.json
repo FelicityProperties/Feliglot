@@ -411,5 +411,13 @@
   "account.translate.copy": "Kopírovat překlad",
   "account.translate.copied": "Zkopírováno",
   "account.translate.notOn": "Překlad celých vět zatím není zapnutý. Odpovídající fráze z našich kurzů najdeš níže.",
-  "account.translate.learnTitle": "Jak to říct, slovo od slova"
+  "account.translate.learnTitle": "Jak to říct, slovo od slova",
+  "app.chat.label": "AI chat",
+  "app.chat.hello": "Ahoj, jsem Feli, AI učitel. Zeptej se mě, co znamená slovo, jak něco říct, nebo si se mnou procvičuj.",
+  "app.chat.placeholder": "Zeptej se na slovo nebo frázi…",
+  "app.chat.send": "Odeslat",
+  "app.chat.close": "Zavřít chat",
+  "app.chat.fresh": "Nový chat",
+  "app.chat.note": "Feli je umělá inteligence a může se mýlit. Nesdílej prosím osobní údaje.",
+  "app.chat.error": "Promiň, teď nemohu odpovědět. Zkus to prosím později."
 }

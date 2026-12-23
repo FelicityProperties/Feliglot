@@ -447,5 +447,13 @@
   "account.translate.copy": "انسخ الترجمة",
   "account.translate.copied": "اتنسخ",
   "account.translate.notOn": "ترجمة الجمل الكاملة لسه مش متفعّلة. هتلاقي تحت عبارات من كورساتنا لما تطابق.",
-  "account.translate.learnTitle": "تقولها إزاي، كلمة كلمة"
+  "account.translate.learnTitle": "تقولها إزاي، كلمة كلمة",
+  "app.chat.label": "دردشة ذكية",
+  "app.chat.hello": "أهلاً، أنا Feli، مدرّس لغات بالذكاء الاصطناعي. اسألني كلمة معناها إيه، أو تقول حاجة إزاي، أو اتمرّن معايا.",
+  "app.chat.placeholder": "اسأل عن كلمة أو جملة…",
+  "app.chat.send": "ابعت",
+  "app.chat.close": "اقفل الدردشة",
+  "app.chat.fresh": "محادثة جديدة",
+  "app.chat.note": "Feli ذكاء اصطناعي وممكن يغلط. من فضلك ما تكتبش بيانات شخصية.",
+  "app.chat.error": "آسف، مش قادر أرد دلوقتي. جرّب تاني بعد شوية."
 }

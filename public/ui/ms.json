@@ -357,5 +357,13 @@
   "account.translate.copy": "Salin terjemahan",
   "account.translate.copied": "Disalin",
   "account.translate.notOn": "Terjemahan ayat penuh belum diaktifkan. Frasa daripada kursus kami dipaparkan di bawah jika sepadan.",
-  "account.translate.learnTitle": "Cara menyebutnya, perkataan demi perkataan"
+  "account.translate.learnTitle": "Cara menyebutnya, perkataan demi perkataan",
+  "app.chat.label": "Sembang AI",
+  "app.chat.hello": "Hai, saya Feli, tutor AI. Tanya saya maksud sesuatu perkataan, cara menyebut sesuatu, atau berlatih bersama saya.",
+  "app.chat.placeholder": "Tanya tentang perkataan atau frasa…",
+  "app.chat.send": "Hantar",
+  "app.chat.close": "Tutup sembang",
+  "app.chat.fresh": "Sembang baharu",
+  "app.chat.note": "Feli ialah AI dan boleh tersilap. Sila jangan kongsi butiran peribadi.",
+  "app.chat.error": "Maaf, saya tidak dapat menjawab sekarang. Sila cuba lagi nanti."
 }

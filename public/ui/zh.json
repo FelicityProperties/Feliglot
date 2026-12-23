@@ -357,5 +357,13 @@
   "account.translate.copy": "复制译文",
   "account.translate.copied": "已复制",
   "account.translate.notOn": "整句翻译尚未开启。匹配时，下方会显示我们课程中的短语。",
-  "account.translate.learnTitle": "逐词学说法"
+  "account.translate.learnTitle": "逐词学说法",
+  "app.chat.label": "AI 对话",
+  "app.chat.hello": "你好，我是 Feli，一位 AI 老师。你可以问我某个词的意思、某句话怎么说，或者和我一起练习。",
+  "app.chat.placeholder": "询问某个词或短语…",
+  "app.chat.send": "发送",
+  "app.chat.close": "关闭对话",
+  "app.chat.fresh": "新对话",
+  "app.chat.note": "Feli 是 AI，可能会出错。请勿提供个人信息。",
+  "app.chat.error": "抱歉，我现在无法回答。请稍后再试。"
 }

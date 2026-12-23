@@ -357,5 +357,13 @@
   "account.translate.copy": "번역 복사",
   "account.translate.copied": "복사됨",
   "account.translate.notOn": "문장 전체 번역은 아직 지원되지 않아요. 일치하는 강좌 표현이 있으면 아래에 보여 드려요.",
-  "account.translate.learnTitle": "단어별로 말하는 법"
+  "account.translate.learnTitle": "단어별로 말하는 법",
+  "app.chat.label": "AI 채팅",
+  "app.chat.hello": "안녕하세요, AI 튜터 Feli예요. 단어의 뜻이나 표현 방법을 물어보거나 저와 함께 연습해 보세요.",
+  "app.chat.placeholder": "단어나 표현을 물어보세요…",
+  "app.chat.send": "보내기",
+  "app.chat.close": "채팅 닫기",
+  "app.chat.fresh": "새 채팅",
+  "app.chat.note": "Feli는 AI이며 실수할 수 있어요. 개인정보는 입력하지 마세요.",
+  "app.chat.error": "죄송해요, 지금은 답할 수 없어요. 나중에 다시 시도해 주세요."
 }

@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopiér oversættelse",
   "account.translate.copied": "Kopieret",
   "account.translate.notOn": "Oversættelse af hele sætninger er ikke slået til endnu. Sætninger fra vores kurser vises nedenfor, når de passer.",
-  "account.translate.learnTitle": "Sådan siger du det, ord for ord"
+  "account.translate.learnTitle": "Sådan siger du det, ord for ord",
+  "app.chat.label": "AI-chat",
+  "app.chat.hello": "Hej, jeg er Feli, en AI-lærer. Spørg mig, hvad et ord betyder, hvordan man siger noget, eller øv dig med mig.",
+  "app.chat.placeholder": "Spørg om et ord eller en sætning…",
+  "app.chat.send": "Send",
+  "app.chat.close": "Luk chatten",
+  "app.chat.fresh": "Ny chat",
+  "app.chat.note": "Feli er en AI og kan tage fejl. Del ikke personlige oplysninger.",
+  "app.chat.error": "Beklager, jeg kan ikke svare lige nu. Prøv igen senere."
 }

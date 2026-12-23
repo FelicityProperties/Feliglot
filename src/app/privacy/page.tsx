@@ -4,7 +4,7 @@ import Prose from "@/components/Prose";
 export const metadata: Metadata = { title: "Privacy policy", description: "What Feliglot collects, why, and how to delete it." };
 
 const CONTACT = process.env.NEXT_PUBLIC_CONTACT_EMAIL;
-const UPDATED = "1 October 2026";
+const UPDATED = "23 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -70,12 +70,17 @@ export default function PrivacyPage() {
           If you use &ldquo;Translate &amp; explain&rdquo;, the text you type is sent to Anthropic, our AI provider, to produce the
           translation. Don&apos;t type personal information there.
         </li>
+        <li>
+          If you use Feli, the AI chat, what you write in it is sent to Anthropic, directly or through our host Vercel, to
+          write the answer. We don&apos;t store the chat: it is gone when you close or reload the page. Feli is an AI and can
+          make mistakes, so please don&apos;t type personal information there.
+        </li>
       </ul>
 
       <h2>Who can see it</h2>
       <p>
         Only Felicity, to run and improve Feliglot. Our providers (Vercel for hosting, Neon for the database, Anthropic for AI
-        translation, Google for sign-in) handle data only to provide their service to us.
+        translation and the AI chat, Google for sign-in) handle data only to provide their service to us.
       </p>
 
       <h2>How long we keep it</h2>

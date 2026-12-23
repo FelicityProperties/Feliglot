@@ -411,5 +411,13 @@
   "account.translate.copy": "Kopiuj tłumaczenie",
   "account.translate.copied": "Skopiowano",
   "account.translate.notOn": "Tłumaczenie całych zdań nie jest jeszcze włączone. Pasujące zwroty z naszych kursów pokazujemy poniżej.",
-  "account.translate.learnTitle": "Jak to powiedzieć, słowo po słowie"
+  "account.translate.learnTitle": "Jak to powiedzieć, słowo po słowie",
+  "app.chat.label": "Czat AI",
+  "app.chat.hello": "Cześć, jestem Feli, nauczyciel AI. Zapytaj mnie, co znaczy słowo, jak coś powiedzieć, albo ćwicz ze mną.",
+  "app.chat.placeholder": "Zapytaj o słowo lub zwrot…",
+  "app.chat.send": "Wyślij",
+  "app.chat.close": "Zamknij czat",
+  "app.chat.fresh": "Nowy czat",
+  "app.chat.note": "Feli to AI i może się mylić. Nie podawaj danych osobowych.",
+  "app.chat.error": "Przepraszam, nie mogę teraz odpowiedzieć. Spróbuj ponownie później."
 }

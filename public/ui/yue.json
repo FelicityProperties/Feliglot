@@ -357,5 +357,13 @@
   "account.translate.copy": "複製譯文",
   "account.translate.copied": "已複製",
   "account.translate.notOn": "整句翻譯暫時未開放。如果有配對到，下面會顯示我哋課程入面嘅句子。",
-  "account.translate.learnTitle": "逐個字教你點講"
+  "account.translate.learnTitle": "逐個字教你點講",
+  "app.chat.label": "AI 傾偈",
+  "app.chat.hello": "你好，我係 Feli，一個 AI 導師。你可以問我某個字點解、某句嘢點講，或者同我一齊練習。",
+  "app.chat.placeholder": "問下某個字或者某句嘢…",
+  "app.chat.send": "傳送",
+  "app.chat.close": "閂咗佢",
+  "app.chat.fresh": "新對話",
+  "app.chat.note": "Feli 係 AI，可能會出錯。請唔好提供個人資料。",
+  "app.chat.error": "唔好意思，我而家答唔到。請遲啲再試。"
 }

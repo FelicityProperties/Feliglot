@@ -375,5 +375,13 @@
   "account.translate.copy": "Fordítás másolása",
   "account.translate.copied": "Másolva",
   "account.translate.notOn": "A teljes mondatok fordítása még nincs bekapcsolva. Lent megjelennek a kurzusainkból származó egyező kifejezések.",
-  "account.translate.learnTitle": "Hogyan mondják, szóról szóra"
+  "account.translate.learnTitle": "Hogyan mondják, szóról szóra",
+  "app.chat.label": "AI-csevegés",
+  "app.chat.hello": "Szia, Feli vagyok, egy AI-tanár. Kérdezd meg tőlem, mit jelent egy szó, hogyan mondunk valamit, vagy gyakorolj velem.",
+  "app.chat.placeholder": "Kérdezz egy szóról vagy kifejezésről…",
+  "app.chat.send": "Küldés",
+  "app.chat.close": "Csevegés bezárása",
+  "app.chat.fresh": "Új csevegés",
+  "app.chat.note": "Feli mesterséges intelligencia, és tévedhet. Kérjük, ne adj meg személyes adatokat.",
+  "app.chat.error": "Sajnálom, most nem tudok válaszolni. Kérlek, próbáld újra később."
 }

@@ -447,5 +447,13 @@
   "account.translate.copy": "Copïo'r cyfieithiad",
   "account.translate.copied": "Wedi'i gopïo",
   "account.translate.notOn": "Dydy cyfieithu brawddegau llawn ddim wedi'i droi ymlaen eto. Mae ymadroddion o'n cyrsiau yn ymddangos isod pan fyddan nhw'n cyfateb.",
-  "account.translate.learnTitle": "Sut i'w ddweud, gair am air"
+  "account.translate.learnTitle": "Sut i'w ddweud, gair am air",
+  "app.chat.label": "Sgwrs AI",
+  "app.chat.hello": "Helo, Feli ydw i, tiwtor AI. Gofynna i mi beth yw ystyr gair, sut i ddweud rhywbeth, neu ymarfer gyda fi.",
+  "app.chat.placeholder": "Gofynna am air neu ymadrodd…",
+  "app.chat.send": "Anfon",
+  "app.chat.close": "Cau'r sgwrs",
+  "app.chat.fresh": "Sgwrs newydd",
+  "app.chat.note": "AI yw Feli ac mae'n gallu gwneud camgymeriadau. Paid â rhannu manylion personol, os gweli di'n dda.",
+  "app.chat.error": "Mae'n ddrwg gen i, alla i ddim ateb ar hyn o bryd. Rho gynnig arall arni yn nes ymlaen."
 }

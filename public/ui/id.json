@@ -357,5 +357,13 @@
   "account.translate.copy": "Salin terjemahan",
   "account.translate.copied": "Tersalin",
   "account.translate.notOn": "Terjemahan kalimat lengkap belum diaktifkan. Frasa dari kursus kami akan ditampilkan di bawah jika cocok.",
-  "account.translate.learnTitle": "Cara mengucapkannya, kata demi kata"
+  "account.translate.learnTitle": "Cara mengucapkannya, kata demi kata",
+  "app.chat.label": "Chat AI",
+  "app.chat.hello": "Hai, aku Feli, tutor AI. Tanyakan arti sebuah kata, cara mengatakan sesuatu, atau berlatihlah bersamaku.",
+  "app.chat.placeholder": "Tanya tentang kata atau frasa…",
+  "app.chat.send": "Kirim",
+  "app.chat.close": "Tutup chat",
+  "app.chat.fresh": "Chat baru",
+  "app.chat.note": "Feli adalah AI dan bisa salah. Mohon jangan bagikan data pribadi.",
+  "app.chat.error": "Maaf, aku tidak bisa menjawab sekarang. Silakan coba lagi nanti."
 }

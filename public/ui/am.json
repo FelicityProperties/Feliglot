@@ -375,5 +375,13 @@
   "account.translate.copy": "ትርጉሙን ቅዳ",
   "account.translate.copied": "ተቀድቷል",
   "account.translate.notOn": "የሙሉ ዓረፍተ ነገር ትርጉም ገና አልበራም። ከኮርሶቻችን የሚመሳሰሉ ሐረጎች ሲገኙ ከታች ይታያሉ።",
-  "account.translate.learnTitle": "እንዴት እንደሚባል፣ ቃል በቃል"
+  "account.translate.learnTitle": "እንዴት እንደሚባል፣ ቃል በቃል",
+  "app.chat.label": "AI ውይይት",
+  "app.chat.hello": "ሰላም፣ እኔ ፌሊ ነኝ፣ የAI አስተማሪ። የቃል ትርጉም፣ አንድን ነገር እንዴት እንደሚባል ይጠይቁኝ፣ ወይም አብረን እንለማመድ።",
+  "app.chat.placeholder": "ስለ ቃል ወይም ሐረግ ይጠይቁ…",
+  "app.chat.send": "ላክ",
+  "app.chat.close": "ውይይቱን ዝጋ",
+  "app.chat.fresh": "አዲስ ውይይት",
+  "app.chat.note": "ፌሊ AI ነው፣ ሊሳሳት ይችላል። እባክዎ የግል መረጃ አያጋሩ።",
+  "app.chat.error": "ይቅርታ፣ አሁን መመለስ አልችልም። እባክዎ ቆይተው እንደገና ይሞክሩ።"
 }

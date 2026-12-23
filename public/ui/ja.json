@@ -357,5 +357,13 @@
   "account.translate.copy": "翻訳をコピー",
   "account.translate.copied": "コピーしました",
   "account.translate.notOn": "文章全体の翻訳はまだご利用いただけません。一致するコースのフレーズがあれば下に表示されます。",
-  "account.translate.learnTitle": "単語ごとの言い方"
+  "account.translate.learnTitle": "単語ごとの言い方",
+  "app.chat.label": "AIチャット",
+  "app.chat.hello": "こんにちは、AIチューターのFeliです。単語の意味や言い方を聞いたり、一緒に練習したりできます。",
+  "app.chat.placeholder": "単語やフレーズについて質問…",
+  "app.chat.send": "送信",
+  "app.chat.close": "チャットを閉じる",
+  "app.chat.fresh": "新しいチャット",
+  "app.chat.note": "FeliはAIのため、間違えることがあります。個人情報は入力しないでください。",
+  "app.chat.error": "申し訳ありません。今は回答できません。後でもう一度お試しください。"
 }

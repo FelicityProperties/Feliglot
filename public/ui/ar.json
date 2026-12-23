@@ -447,5 +447,13 @@
   "account.translate.copy": "نسخ الترجمة",
   "account.translate.copied": "تم النسخ",
   "account.translate.notOn": "ترجمة الجمل الكاملة غير مفعّلة بعد. تظهر أدناه عبارات من دوراتنا عند تطابقها.",
-  "account.translate.learnTitle": "كيف تقولها، كلمة بكلمة"
+  "account.translate.learnTitle": "كيف تقولها، كلمة بكلمة",
+  "app.chat.label": "دردشة ذكية",
+  "app.chat.hello": "مرحباً، أنا Feli، معلّم لغات بالذكاء الاصطناعي. اسألني عن معنى كلمة، أو كيف تقول شيئاً، أو تدرّب معي.",
+  "app.chat.placeholder": "اسأل عن كلمة أو عبارة…",
+  "app.chat.send": "إرسال",
+  "app.chat.close": "إغلاق الدردشة",
+  "app.chat.fresh": "محادثة جديدة",
+  "app.chat.note": "Feli ذكاء اصطناعي وقد يخطئ. يُرجى عدم مشاركة بيانات شخصية.",
+  "app.chat.error": "عذراً، لا أستطيع الإجابة الآن. يُرجى المحاولة لاحقاً."
 }

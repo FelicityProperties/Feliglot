@@ -357,5 +357,13 @@
   "account.translate.copy": "คัดลอกคำแปล",
   "account.translate.copied": "คัดลอกแล้ว",
   "account.translate.notOn": "ยังไม่เปิดใช้การแปลทั้งประโยค หากมีวลีจากคอร์สของเราที่ตรงกัน จะแสดงอยู่ด้านล่าง",
-  "account.translate.learnTitle": "พูดอย่างไร ทีละคำ"
+  "account.translate.learnTitle": "พูดอย่างไร ทีละคำ",
+  "app.chat.label": "แชต AI",
+  "app.chat.hello": "สวัสดี เราคือ Feli ครูสอนภาษา AI ถามความหมายของคำ วิธีพูดสิ่งต่าง ๆ หรือฝึกไปด้วยกันได้เลย",
+  "app.chat.placeholder": "ถามเกี่ยวกับคำหรือวลี…",
+  "app.chat.send": "ส่ง",
+  "app.chat.close": "ปิดแชต",
+  "app.chat.fresh": "แชตใหม่",
+  "app.chat.note": "Feli เป็น AI และอาจผิดพลาดได้ โปรดอย่าให้ข้อมูลส่วนตัว",
+  "app.chat.error": "ขออภัย ตอนนี้ยังตอบไม่ได้ โปรดลองอีกครั้งภายหลัง"
 }

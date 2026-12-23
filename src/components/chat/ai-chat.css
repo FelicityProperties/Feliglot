@@ -1,0 +1,304 @@
+/* The AI chat's button and window (AiChat.tsx): navy, a thin gold line, the real FP emblem, as on the other Felicity
+   sites. Plain CSS with its own colours, so it looks the same on every site and in dark mode.
+   A site places the button with --aic-bottom and --aic-right on .aic. */
+.aic {
+  --aic-navy: #0b1a33;
+  --aic-gold: #d9b46a;
+  --aic-line: rgb(217 180 106 / 0.6);
+  --aic-ink: #14213a;
+  --aic-paper: #fff;
+  --aic-soft: #f3f4f7;
+  --aic-rule: #e2e5eb;
+  --aic-quiet: #5b6577;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.aic button,
+.aic textarea {
+  font: inherit;
+  letter-spacing: normal;
+}
+.aic button {
+  cursor: pointer;
+}
+.aic :focus-visible {
+  outline: 2px solid var(--aic-gold);
+  outline-offset: 2px;
+}
+.aic img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 50%;
+}
+
+.aic-launcher {
+  position: fixed;
+  z-index: 30;
+  bottom: var(--aic-bottom, max(1.25rem, env(safe-area-inset-bottom)));
+  right: var(--aic-right, max(1.25rem, env(safe-area-inset-right)));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid var(--aic-line);
+  border-radius: 999px;
+  background: var(--aic-navy);
+  color: #fff;
+  box-shadow: 0 10px 28px rgb(11 26 51 / 0.32);
+  white-space: nowrap;
+}
+.aic-launcher .aic-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.aic-launcher b {
+  color: var(--aic-gold);
+  font-weight: 600;
+}
+@media (min-width: 640px) {
+  .aic-launcher {
+    width: auto;
+    height: 52px;
+    padding: 0 16px 0 6px;
+  }
+  .aic-launcher[dir="rtl"] {
+    padding: 0 6px 0 16px;
+  }
+  .aic-launcher .aic-text {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .aic-launcher {
+    transition: transform 0.2s ease;
+  }
+  .aic-launcher:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.aic-panel {
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--aic-paper);
+  color: var(--aic-ink);
+  color-scheme: light;
+  text-align: start;
+}
+@supports (height: 100dvh) {
+  .aic-panel {
+    bottom: auto;
+    height: 100dvh;
+  }
+}
+@media (min-width: 640px) {
+  .aic-panel {
+    inset: auto var(--aic-right, 1.25rem) 1.25rem auto;
+    width: 400px;
+    height: min(640px, calc(100vh - 2.5rem));
+    border: 1px solid var(--aic-line);
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgb(11 26 51 / 0.35);
+  }
+}
+
+.aic-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: max(12px, env(safe-area-inset-top)) 12px 12px 16px;
+  background: var(--aic-navy);
+  color: #fff;
+}
+.aic-title {
+  flex: 1;
+  min-width: 0;
+}
+.aic-title h2 {
+  margin: 0;
+  color: var(--aic-gold);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+.aic-title p {
+  margin: 0;
+  color: rgb(255 255 255 / 0.78);
+  font-size: 13px;
+  line-height: 1.35;
+}
+.aic-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+}
+
+.aic-log {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px;
+}
+.aic-bubble {
+  max-width: 88%;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: var(--aic-soft);
+  color: var(--aic-ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.aic-bubble a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.aic-mine {
+  align-self: flex-end;
+  background: var(--aic-navy);
+  color: #fff;
+}
+.aic-starters {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.aic-starters button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--aic-rule);
+  border-radius: 22px;
+  background: var(--aic-paper);
+  color: var(--aic-ink);
+  font-size: 14px;
+  text-align: start;
+}
+.aic-starters button:hover {
+  border-color: var(--aic-gold);
+}
+.aic-typing {
+  display: flex;
+  gap: 5px;
+  padding: 14px;
+}
+.aic-typing i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--aic-quiet);
+  opacity: 0.4;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .aic-typing i {
+    animation: aic-dot 1.2s infinite;
+  }
+  .aic-typing i:nth-child(2) {
+    animation-delay: 0.15s;
+  }
+  .aic-typing i:nth-child(3) {
+    animation-delay: 0.3s;
+  }
+}
+@keyframes aic-dot {
+  40% {
+    opacity: 1;
+  }
+}
+
+.aic-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 12px 12px 6px;
+  border-top: 1px solid var(--aic-rule);
+}
+.aic-form textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: 46px;
+  max-height: 140px;
+  padding: 10px 14px;
+  border: 1px solid #b9c0cc;
+  border-radius: 14px;
+  background: var(--aic-paper);
+  color: var(--aic-ink);
+  /* 16px: below it an iPhone zooms the page in. */
+  font-size: 16px;
+  resize: none;
+  field-sizing: content;
+}
+.aic-form textarea::placeholder {
+  color: var(--aic-quiet);
+  opacity: 1;
+}
+.aic-form button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border: 0;
+  border-radius: 14px;
+  background: var(--aic-navy);
+  color: var(--aic-gold);
+}
+.aic-form button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+.aic-note {
+  margin: 0;
+  padding: 0 14px max(12px, env(safe-area-inset-bottom));
+  color: var(--aic-quiet);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.aic-note a,
+.aic-note button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.aic-help {
+  display: block;
+  margin-top: 2px;
+}
+@media print {
+  .aic {
+    display: none;
+  }
+}

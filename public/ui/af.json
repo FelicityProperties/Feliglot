@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopieer vertaling",
   "account.translate.copied": "Gekopieer",
   "account.translate.notOn": "Volsin-vertaling is nog nie aangeskakel nie. Frases uit ons kursusse word hieronder gewys wanneer hulle ooreenstem.",
-  "account.translate.learnTitle": "Hoe om dit te sê, woord vir woord"
+  "account.translate.learnTitle": "Hoe om dit te sê, woord vir woord",
+  "app.chat.label": "KI-klets",
+  "app.chat.hello": "Hallo, ek is Feli, 'n KI-tutor. Vra my wat 'n woord beteken, hoe om iets te sê, of om saam met jou te oefen.",
+  "app.chat.placeholder": "Vra oor 'n woord of frase…",
+  "app.chat.send": "Stuur",
+  "app.chat.close": "Maak klets toe",
+  "app.chat.fresh": "Nuwe klets",
+  "app.chat.note": "Feli is 'n KI en kan foute maak. Moet asseblief nie persoonlike besonderhede deel nie.",
+  "app.chat.error": "Jammer, ek kan nie nou antwoord nie. Probeer asseblief later weer."
 }

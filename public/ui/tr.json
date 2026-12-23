@@ -375,5 +375,13 @@
   "account.translate.copy": "Çeviriyi kopyala",
   "account.translate.copied": "Kopyalandı",
   "account.translate.notOn": "Tam cümle çevirisi henüz açık değil. Eşleştiğinde kurslarımızdaki ifadeler aşağıda gösterilir.",
-  "account.translate.learnTitle": "Kelime kelime nasıl söylenir"
+  "account.translate.learnTitle": "Kelime kelime nasıl söylenir",
+  "app.chat.label": "Yapay zekâ sohbeti",
+  "app.chat.hello": "Merhaba, ben Feli, bir yapay zekâ öğretmeniyim. Bana bir kelimenin anlamını, bir şeyin nasıl söylendiğini sor ya da benimle pratik yap.",
+  "app.chat.placeholder": "Bir kelime veya ifade sor…",
+  "app.chat.send": "Gönder",
+  "app.chat.close": "Sohbeti kapat",
+  "app.chat.fresh": "Yeni sohbet",
+  "app.chat.note": "Feli bir yapay zekâdır ve hata yapabilir. Lütfen kişisel bilgi paylaşma.",
+  "app.chat.error": "Üzgünüm, şu anda yanıt veremiyorum. Lütfen daha sonra tekrar dene."
 }

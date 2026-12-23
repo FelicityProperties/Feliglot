@@ -393,5 +393,13 @@
   "account.translate.copy": "Copiază traducerea",
   "account.translate.copied": "Copiat",
   "account.translate.notOn": "Traducerea propozițiilor întregi nu este încă activată. Mai jos apar expresiile din cursurile noastre care se potrivesc.",
-  "account.translate.learnTitle": "Cum se spune, cuvânt cu cuvânt"
+  "account.translate.learnTitle": "Cum se spune, cuvânt cu cuvânt",
+  "app.chat.label": "Chat AI",
+  "app.chat.hello": "Bună, sunt Feli, un tutor AI. Întreabă-mă ce înseamnă un cuvânt, cum se spune ceva, sau exersează cu mine.",
+  "app.chat.placeholder": "Întreabă despre un cuvânt sau o expresie…",
+  "app.chat.send": "Trimite",
+  "app.chat.close": "Închide chatul",
+  "app.chat.fresh": "Chat nou",
+  "app.chat.note": "Feli este o inteligență artificială și poate greși. Te rugăm să nu distribui date personale.",
+  "app.chat.error": "Îmi pare rău, nu pot răspunde acum. Te rog să încerci mai târziu."
 }

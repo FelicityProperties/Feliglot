@@ -375,5 +375,13 @@
   "account.translate.copy": "ترجمہ کاپی کریں",
   "account.translate.copied": "کاپی ہو گیا",
   "account.translate.notOn": "پورے جملوں کا ترجمہ ابھی آن نہیں ہے۔ مطابقت ہونے پر ہمارے کورسز کے فقرے نیچے دکھائے جاتے ہیں۔",
-  "account.translate.learnTitle": "اسے کیسے کہیں، لفظ بہ لفظ"
+  "account.translate.learnTitle": "اسے کیسے کہیں، لفظ بہ لفظ",
+  "app.chat.label": "AI چیٹ",
+  "app.chat.hello": "السلام علیکم، میں Feli ہوں، ایک AI استاد۔ مجھ سے کسی لفظ کا مطلب یا کچھ کہنے کا طریقہ پوچھیں، یا میرے ساتھ مشق کریں۔",
+  "app.chat.placeholder": "کسی لفظ یا فقرے کے بارے میں پوچھیں…",
+  "app.chat.send": "بھیجیں",
+  "app.chat.close": "چیٹ بند کریں",
+  "app.chat.fresh": "نئی چیٹ",
+  "app.chat.note": "Feli ایک AI ہے اور غلطی کر سکتا ہے۔ براہِ کرم ذاتی معلومات نہ دیں۔",
+  "app.chat.error": "معذرت، میں ابھی جواب نہیں دے سکتا۔ براہِ کرم بعد میں دوبارہ کوشش کریں۔"
 }

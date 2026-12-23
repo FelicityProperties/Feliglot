@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopii tradukon",
   "account.translate.copied": "Kopiita",
   "account.translate.notOn": "Tutfraza tradukado ankoraŭ ne estas ŝaltita. Frazoj el niaj kursoj aperas sube, kiam ili kongruas.",
-  "account.translate.learnTitle": "Kiel diri ĝin, vorton post vorto"
+  "account.translate.learnTitle": "Kiel diri ĝin, vorton post vorto",
+  "app.chat.label": "AI-babilejo",
+  "app.chat.hello": "Saluton, mi estas Feli, AI-instruisto. Demandu min, kion signifas vorto, kiel diri ion, aŭ ekzerciĝu kun mi.",
+  "app.chat.placeholder": "Demandu pri vorto aŭ frazo…",
+  "app.chat.send": "Sendi",
+  "app.chat.close": "Fermi la babilejon",
+  "app.chat.fresh": "Nova babilado",
+  "app.chat.note": "Feli estas artefarita inteligenteco kaj povas erari. Bonvolu ne kunhavigi personajn datumojn.",
+  "app.chat.error": "Pardonu, mi ne povas respondi nun. Bonvolu reprovi poste."
 }

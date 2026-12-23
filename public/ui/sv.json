@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopiera översättning",
   "account.translate.copied": "Kopierat",
   "account.translate.notOn": "Översättning av hela meningar är inte påslaget än. Fraser från våra kurser visas nedan när de matchar.",
-  "account.translate.learnTitle": "Så säger man det, ord för ord"
+  "account.translate.learnTitle": "Så säger man det, ord för ord",
+  "app.chat.label": "AI-chatt",
+  "app.chat.hello": "Hej, jag är Feli, en AI-lärare. Fråga mig vad ett ord betyder, hur man säger något, eller öva med mig.",
+  "app.chat.placeholder": "Fråga om ett ord eller en fras…",
+  "app.chat.send": "Skicka",
+  "app.chat.close": "Stäng chatten",
+  "app.chat.fresh": "Ny chatt",
+  "app.chat.note": "Feli är en AI och kan göra fel. Dela inga personuppgifter.",
+  "app.chat.error": "Tyvärr kan jag inte svara just nu. Försök igen senare."
 }

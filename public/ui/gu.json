@@ -375,5 +375,13 @@
   "account.translate.copy": "અનુવાદ કૉપિ કરો",
   "account.translate.copied": "કૉપિ થયું",
   "account.translate.notOn": "આખાં વાક્યોનો અનુવાદ હજી ચાલુ નથી. મેળ ખાય ત્યારે અમારા કોર્સના શબ્દસમૂહો નીચે બતાવાય છે.",
-  "account.translate.learnTitle": "આ કેવી રીતે કહેવાય, શબ્દે શબ્દ"
+  "account.translate.learnTitle": "આ કેવી રીતે કહેવાય, શબ્દે શબ્દ",
+  "app.chat.label": "AI ચેટ",
+  "app.chat.hello": "નમસ્તે, હું Feli છું, એક AI શિક્ષક. કોઈ શબ્દનો અર્થ શું છે, કંઈક કેવી રીતે કહેવું તે મને પૂછો, અથવા મારી સાથે પ્રેક્ટિસ કરો.",
+  "app.chat.placeholder": "શબ્દ અથવા વાક્ય વિશે પૂછો…",
+  "app.chat.send": "મોકલો",
+  "app.chat.close": "ચેટ બંધ કરો",
+  "app.chat.fresh": "નવી ચેટ",
+  "app.chat.note": "Feli એક AI છે અને ભૂલ કરી શકે છે. કૃપા કરીને વ્યક્તિગત માહિતી ન આપો.",
+  "app.chat.error": "માફ કરશો, હું હમણાં જવાબ આપી શકતો નથી. કૃપા કરીને પછી ફરી પ્રયાસ કરો."
 }

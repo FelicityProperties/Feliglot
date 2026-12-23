@@ -447,5 +447,13 @@
   "account.translate.copy": "انسخ الترجمة",
   "account.translate.copied": "انتسخ",
   "account.translate.notOn": "ترجمة الجمل الكاملة مب مفعّلة للحين. بتطلع لك تحت عبارات من دوراتنا إذا تطابقت.",
-  "account.translate.learnTitle": "شلون تقولها، كلمة كلمة"
+  "account.translate.learnTitle": "شلون تقولها، كلمة كلمة",
+  "app.chat.label": "دردشة ذكية",
+  "app.chat.hello": "هلا، أنا Feli، معلّم لغات بالذكاء الاصطناعي. اسألني عن معنى كلمة، أو كيف تقول شي، أو تمرّن وياي.",
+  "app.chat.placeholder": "اسأل عن كلمة أو عبارة…",
+  "app.chat.send": "أرسل",
+  "app.chat.close": "سكّر الدردشة",
+  "app.chat.fresh": "محادثة يديدة",
+  "app.chat.note": "Feli ذكاء اصطناعي وممكن يغلط. لو سمحت لا تشارك بيانات شخصية.",
+  "app.chat.error": "السموحة، ما أقدر أجاوب الحين. جرّب مرة ثانية بعدين."
 }

@@ -411,5 +411,13 @@
   "account.translate.copy": "Kopiraj prijevod",
   "account.translate.copied": "Kopirano",
   "account.translate.notOn": "Prijevod cijelih rečenica još nije uključen. Fraze s naših tečajeva prikazuju se ispod kada se podudaraju.",
-  "account.translate.learnTitle": "Kako se to kaže, riječ po riječ"
+  "account.translate.learnTitle": "Kako se to kaže, riječ po riječ",
+  "app.chat.label": "AI chat",
+  "app.chat.hello": "Bok, ja sam Feli, AI učitelj. Pitaj me što znači neka riječ, kako se nešto kaže ili vježbaj sa mnom.",
+  "app.chat.placeholder": "Pitaj o riječi ili izrazu…",
+  "app.chat.send": "Pošalji",
+  "app.chat.close": "Zatvori chat",
+  "app.chat.fresh": "Novi chat",
+  "app.chat.note": "Feli je umjetna inteligencija i može pogriješiti. Ne dijeli osobne podatke.",
+  "app.chat.error": "Žao mi je, trenutačno ne mogu odgovoriti. Pokušaj ponovno kasnije."
 }

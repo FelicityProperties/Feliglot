@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopioi käännös",
   "account.translate.copied": "Kopioitu",
   "account.translate.notOn": "Kokonaisten lauseiden kääntäminen ei ole vielä käytössä. Kurssiemme fraasit näytetään alla, kun ne vastaavat tekstiä.",
-  "account.translate.learnTitle": "Näin se sanotaan, sana sanalta"
+  "account.translate.learnTitle": "Näin se sanotaan, sana sanalta",
+  "app.chat.label": "Tekoälychat",
+  "app.chat.hello": "Hei, olen Feli, tekoälyopettaja. Kysy minulta, mitä sana tarkoittaa tai miten jokin sanotaan, tai harjoittele kanssani.",
+  "app.chat.placeholder": "Kysy sanasta tai lauseesta…",
+  "app.chat.send": "Lähetä",
+  "app.chat.close": "Sulje chat",
+  "app.chat.fresh": "Uusi keskustelu",
+  "app.chat.note": "Feli on tekoäly ja voi tehdä virheitä. Älä jaa henkilötietoja.",
+  "app.chat.error": "Anteeksi, en voi vastata juuri nyt. Yritä myöhemmin uudelleen."
 }

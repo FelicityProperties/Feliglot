@@ -375,5 +375,13 @@
   "account.translate.copy": "Kwafi fassara",
   "account.translate.copied": "An kwafa",
   "account.translate.notOn": "Ba a kunna fassarar cikakkiyar jumla ba tukuna. Ana nuna jimloli daga kwasa-kwasanmu a ƙasa idan sun dace.",
-  "account.translate.learnTitle": "Yadda ake faɗa, kalma bayan kalma"
+  "account.translate.learnTitle": "Yadda ake faɗa, kalma bayan kalma",
+  "app.chat.label": "Hirar AI",
+  "app.chat.hello": "Sannu, ni ne Feli, malamin AI. Tambaye ni ma'anar kalma, yadda ake faɗin wani abu, ko ka yi atisaye da ni.",
+  "app.chat.placeholder": "Tambaya game da kalma ko jimla…",
+  "app.chat.send": "Aika",
+  "app.chat.close": "Rufe hira",
+  "app.chat.fresh": "Sabuwar hira",
+  "app.chat.note": "Feli AI ne kuma yana iya yin kuskure. Don Allah kada ka bayar da bayanan sirri.",
+  "app.chat.error": "Yi haƙuri, ba zan iya amsawa yanzu ba. Don Allah sake gwadawa daga baya."
 }

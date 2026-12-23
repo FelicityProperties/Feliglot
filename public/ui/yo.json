@@ -357,5 +357,13 @@
   "account.translate.copy": "Ṣe àdàkọ ìtúmọ̀",
   "account.translate.copied": "A ti ṣe àdàkọ",
   "account.translate.notOn": "A kò tíì tan ìtúmọ̀ odindi gbólóhùn. Àwọn gbólóhùn láti inú àwọn ẹ̀kọ́ wa yóò hàn nísàlẹ̀ tí wọ́n bá bá a mu.",
-  "account.translate.learnTitle": "Bí a ṣe ń sọ ọ́, ọ̀rọ̀ kọ̀ọ̀kan"
+  "account.translate.learnTitle": "Bí a ṣe ń sọ ọ́, ọ̀rọ̀ kọ̀ọ̀kan",
+  "app.chat.label": "Ìtàkúrọ̀sọ AI",
+  "app.chat.hello": "Báwo ni, èmi ni Feli, olùkọ́ AI. Bi mí ní ìtumọ̀ ọ̀rọ̀ kan, bí a ṣe ń sọ nǹkan, tàbí ṣe ìdánrawò pẹ̀lú mi.",
+  "app.chat.placeholder": "Béèrè nípa ọ̀rọ̀ tàbí gbólóhùn kan…",
+  "app.chat.send": "Fi ránṣẹ́",
+  "app.chat.close": "Pa ìtàkúrọ̀sọ dé",
+  "app.chat.fresh": "Ìtàkúrọ̀sọ tuntun",
+  "app.chat.note": "AI ni Feli, ó sì lè ṣe àṣìṣe. Jọ̀wọ́ má ṣe fi ìwífún ara ẹni síbí.",
+  "app.chat.error": "Má bínú, mi ò lè dáhùn báyìí. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míì."
 }

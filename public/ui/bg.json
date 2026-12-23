@@ -375,5 +375,13 @@
   "account.translate.copy": "Копирай превода",
   "account.translate.copied": "Копирано",
   "account.translate.notOn": "Преводът на цели изречения още не е включен. Отдолу се показват съвпадащи фрази от нашите курсове.",
-  "account.translate.learnTitle": "Как се казва, дума по дума"
+  "account.translate.learnTitle": "Как се казва, дума по дума",
+  "app.chat.label": "AI чат",
+  "app.chat.hello": "Здравей, аз съм Feli, AI учител. Попитай ме какво означава дума, как се казва нещо или се упражнявай с мен.",
+  "app.chat.placeholder": "Попитай за дума или фраза…",
+  "app.chat.send": "Изпрати",
+  "app.chat.close": "Затвори чата",
+  "app.chat.fresh": "Нов чат",
+  "app.chat.note": "Feli е изкуствен интелект и може да греши. Моля, не споделяй лични данни.",
+  "app.chat.error": "Съжалявам, не мога да отговоря в момента. Моля, опитай по-късно."
 }

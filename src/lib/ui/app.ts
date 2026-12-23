@@ -102,6 +102,16 @@ const app = {
   "app.tagline.ar-gulf": "The everyday Arabic you hear in Dubai, Abu Dhabi and across the Gulf.",
   "app.tagline.ar-eg": "The Arabic of Cairo — and of most Arabic films, series and songs.",
 
+  // Feli, the AI chat (src/components/chat)
+  "app.chat.label": "AI chat",
+  "app.chat.hello": "Hi, I'm Feli, an AI tutor. Ask me what a word means, how to say something, or to practise with you.",
+  "app.chat.placeholder": "Ask about a word or phrase…",
+  "app.chat.send": "Send",
+  "app.chat.close": "Close chat",
+  "app.chat.fresh": "New chat",
+  "app.chat.note": "Feli is an AI and can make mistakes. Please don't share personal details.",
+  "app.chat.error": "Sorry, I can't answer right now. Please try again later.",
+
   // Offline page
   "app.offline.title": "You're offline",
   "app.offline.body": "Lessons you've opened before still work. Reconnect to open new ones.",

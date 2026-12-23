@@ -375,5 +375,13 @@
   "account.translate.copy": "Koobiyee turjumaadda",
   "account.translate.copied": "Waa la koobiyeeyay",
   "account.translate.notOn": "Turjumaadda jumlad dhan weli lama shidin. Weedhaha koorsooyinkayaga ayaa hoos ka muuqda marka ay is waafaqaan.",
-  "account.translate.learnTitle": "Sida loo dhaho, eray eray"
+  "account.translate.learnTitle": "Sida loo dhaho, eray eray",
+  "app.chat.label": "Wada-hadal AI",
+  "app.chat.hello": "Salaan, waxaan ahay Feli, macallin AI ah. I weydii macnaha eray, sida wax loo yiraahdo, ama ila tababaro.",
+  "app.chat.placeholder": "Weydii eray ama weedh…",
+  "app.chat.send": "Dir",
+  "app.chat.close": "Xir wada-hadalka",
+  "app.chat.fresh": "Wada-hadal cusub",
+  "app.chat.note": "Feli waa AI wuuna khaldami karaa. Fadlan ha wadaagin macluumaad shakhsi ah.",
+  "app.chat.error": "Waan ka xumahay, hadda ma jawaabi karo. Fadlan mar dambe isku day."
 }

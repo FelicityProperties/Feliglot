@@ -5,6 +5,7 @@ import "@fontsource-variable/noto-sans";
 import AccountLink from "@/components/AccountLink";
 import AppShell from "@/components/AppShell";
 import BottomNav from "@/components/BottomNav";
+import FeliChat from "@/components/chat/FeliChat";
 import Feli from "@/components/Feli";
 import HeaderNav from "@/components/HeaderNav";
 import HeaderStats from "@/components/HeaderStats";
@@ -14,6 +15,7 @@ import SpeakSelect from "@/components/SpeakSelect";
 import T from "@/components/T";
 import VercelAnalytics from "@/components/VercelAnalytics";
 import { LANGUAGES } from "@/lib/languages";
+import { showChat } from "@/lib/server/ai-chat";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 
@@ -86,6 +88,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           </p>
         </footer>
         <BottomNav />
+        {showChat() && <FeliChat />}
         <HtmlLang />
         <PageviewTracker />
         <VercelAnalytics />

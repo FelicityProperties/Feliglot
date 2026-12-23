@@ -375,5 +375,13 @@
   "account.translate.copy": "Tarjimadan nusxa olish",
   "account.translate.copied": "Nusxa olindi",
   "account.translate.notOn": "Butun gap tarjimasi hali yoqilmagan. Kurslarimizdagi mos iboralar quyida koʻrsatiladi.",
-  "account.translate.learnTitle": "Qanday aytiladi — soʻzma-soʻz"
+  "account.translate.learnTitle": "Qanday aytiladi — soʻzma-soʻz",
+  "app.chat.label": "AI suhbat",
+  "app.chat.hello": "Salom, men Feli, AI o‘qituvchiman. Mendan so‘zning ma’nosini, biror narsa qanday aytilishini so‘rang yoki men bilan mashq qiling.",
+  "app.chat.placeholder": "So‘z yoki ibora haqida so‘rang…",
+  "app.chat.send": "Yuborish",
+  "app.chat.close": "Suhbatni yopish",
+  "app.chat.fresh": "Yangi suhbat",
+  "app.chat.note": "Feli sun’iy intellekt va xato qilishi mumkin. Iltimos, shaxsiy ma’lumotlarni yozmang.",
+  "app.chat.error": "Kechirasiz, hozir javob bera olmayman. Iltimos, keyinroq qayta urinib ko‘ring."
 }

@@ -375,5 +375,13 @@
   "account.translate.copy": "Kopyahin ang salin",
   "account.translate.copied": "Nakopya na",
   "account.translate.notOn": "Hindi pa naka-on ang pagsasalin ng buong pangungusap. Ipinapakita sa ibaba ang mga parirala mula sa aming mga kurso kapag tumugma.",
-  "account.translate.learnTitle": "Paano ito sabihin, salita por salita"
+  "account.translate.learnTitle": "Paano ito sabihin, salita por salita",
+  "app.chat.label": "AI chat",
+  "app.chat.hello": "Hi, ako si Feli, isang AI tutor. Itanong sa akin ang ibig sabihin ng isang salita, kung paano sabihin ang isang bagay, o magsanay kasama ko.",
+  "app.chat.placeholder": "Magtanong tungkol sa salita o parirala…",
+  "app.chat.send": "Ipadala",
+  "app.chat.close": "Isara ang chat",
+  "app.chat.fresh": "Bagong chat",
+  "app.chat.note": "Si Feli ay isang AI at maaaring magkamali. Huwag magbahagi ng personal na detalye.",
+  "app.chat.error": "Paumanhin, hindi ako makasagot ngayon. Pakisubukan ulit mamaya."
 }

@@ -393,5 +393,13 @@
   "account.translate.copy": "Copia traduzione",
   "account.translate.copied": "Copiato",
   "account.translate.notOn": "La traduzione di frasi intere non è ancora attiva. Qui sotto trovi le frasi dei nostri corsi che corrispondono.",
-  "account.translate.learnTitle": "Come si dice, parola per parola"
+  "account.translate.learnTitle": "Come si dice, parola per parola",
+  "app.chat.label": "Chat IA",
+  "app.chat.hello": "Ciao, sono Feli, un tutor IA. Chiedimi cosa significa una parola, come si dice qualcosa, o esercitati con me.",
+  "app.chat.placeholder": "Chiedi di una parola o frase…",
+  "app.chat.send": "Invia",
+  "app.chat.close": "Chiudi la chat",
+  "app.chat.fresh": "Nuova chat",
+  "app.chat.note": "Feli è un'IA e può sbagliare. Non condividere dati personali.",
+  "app.chat.error": "Mi dispiace, ora non posso rispondere. Riprova più tardi."
 }

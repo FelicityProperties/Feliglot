@@ -375,5 +375,13 @@
   "account.translate.copy": "Vertaling kopiëren",
   "account.translate.copied": "Gekopieerd",
   "account.translate.notOn": "Vertaling van hele zinnen staat nog niet aan. Zinnen uit onze cursussen zie je hieronder als ze overeenkomen.",
-  "account.translate.learnTitle": "Zo zeg je het, woord voor woord"
+  "account.translate.learnTitle": "Zo zeg je het, woord voor woord",
+  "app.chat.label": "AI-chat",
+  "app.chat.hello": "Hoi, ik ben Feli, een AI-docent. Vraag me wat een woord betekent, hoe je iets zegt, of oefen met me.",
+  "app.chat.placeholder": "Vraag naar een woord of zin…",
+  "app.chat.send": "Verstuur",
+  "app.chat.close": "Chat sluiten",
+  "app.chat.fresh": "Nieuwe chat",
+  "app.chat.note": "Feli is een AI en kan fouten maken. Deel geen persoonlijke gegevens.",
+  "app.chat.error": "Sorry, ik kan nu niet antwoorden. Probeer het later opnieuw."
 }

@@ -375,5 +375,13 @@
   "account.translate.copy": "अनुवाद कॉपी करें",
   "account.translate.copied": "कॉपी हो गया",
   "account.translate.notOn": "पूरे वाक्यों का अनुवाद अभी चालू नहीं है। मेल खाने पर हमारे कोर्स के वाक्यांश नीचे दिखाए जाते हैं।",
-  "account.translate.learnTitle": "इसे कैसे कहें, शब्द-दर-शब्द"
+  "account.translate.learnTitle": "इसे कैसे कहें, शब्द-दर-शब्द",
+  "app.chat.label": "AI चैट",
+  "app.chat.hello": "नमस्ते, मैं Feli हूँ, एक AI शिक्षक। मुझसे किसी शब्द का मतलब या कुछ कहने का तरीका पूछें, या मेरे साथ अभ्यास करें।",
+  "app.chat.placeholder": "किसी शब्द या वाक्यांश के बारे में पूछें…",
+  "app.chat.send": "भेजें",
+  "app.chat.close": "चैट बंद करें",
+  "app.chat.fresh": "नई चैट",
+  "app.chat.note": "Feli एक AI है और गलती कर सकता है। कृपया निजी जानकारी साझा न करें।",
+  "app.chat.error": "माफ़ कीजिए, अभी जवाब नहीं दे सकता। कृपया बाद में फिर कोशिश करें।"
 }

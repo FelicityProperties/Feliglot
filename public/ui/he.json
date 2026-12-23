@@ -393,5 +393,13 @@
   "account.translate.copy": "העתקת התרגום",
   "account.translate.copied": "הועתק",
   "account.translate.notOn": "תרגום משפטים מלאים עדיין לא הופעל. ביטויים מהקורסים שלנו מוצגים למטה כשהם תואמים.",
-  "account.translate.learnTitle": "איך אומרים את זה, מילה במילה"
+  "account.translate.learnTitle": "איך אומרים את זה, מילה במילה",
+  "app.chat.label": "צ'אט AI",
+  "app.chat.hello": "היי, אני Feli, מורה מבוסס בינה מלאכותית. אפשר לשאול אותי מה פירוש מילה, איך אומרים משהו, או להתאמן איתי.",
+  "app.chat.placeholder": "שאלה על מילה או ביטוי…",
+  "app.chat.send": "שליחה",
+  "app.chat.close": "סגירת הצ'אט",
+  "app.chat.fresh": "צ'אט חדש",
+  "app.chat.note": "Feli הוא בינה מלאכותית ועלול לטעות. נא לא לשתף פרטים אישיים.",
+  "app.chat.error": "מצטערים, אי אפשר לענות כרגע. נסו שוב מאוחר יותר."
 }

@@ -375,5 +375,13 @@
   "account.translate.copy": "Übersetzung kopieren",
   "account.translate.copied": "Kopiert",
   "account.translate.notOn": "Die Übersetzung ganzer Sätze ist noch nicht freigeschaltet. Passende Sätze aus unseren Kursen siehst du unten.",
-  "account.translate.learnTitle": "So sagt man es, Wort für Wort"
+  "account.translate.learnTitle": "So sagt man es, Wort für Wort",
+  "app.chat.label": "KI-Chat",
+  "app.chat.hello": "Hallo, ich bin Feli, ein KI-Tutor. Frag mich, was ein Wort bedeutet, wie man etwas sagt, oder übe mit mir.",
+  "app.chat.placeholder": "Frag nach einem Wort oder Satz…",
+  "app.chat.send": "Senden",
+  "app.chat.close": "Chat schließen",
+  "app.chat.fresh": "Neuer Chat",
+  "app.chat.note": "Feli ist eine KI und kann Fehler machen. Bitte teile keine persönlichen Daten.",
+  "app.chat.error": "Leider kann ich gerade nicht antworten. Bitte versuch es später noch einmal."
 }
