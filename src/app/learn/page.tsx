@@ -5,6 +5,7 @@ import { CONCEPTS, UNITS } from "@/lib/curriculum";
 import { LANGUAGES } from "@/lib/languages";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/learn" },
   title: "All languages",
   description: `Choose from ${LANGUAGES.length} language courses — free five-minute lessons with audio, flashcards and quizzes.`,
 };

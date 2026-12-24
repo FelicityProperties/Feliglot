@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const u = getUnit(unit);
   if (!l || !u) return {};
   return {
+    alternates: { canonical: `/learn/${l.code}/${u.slug}` },
     title: `${u.title} in ${l.name}`,
     description: `${u.blurb} Learn ${u.concepts.length} ${l.name} phrases with audio, flashcards and a quick quiz.`,
   };

@@ -23,6 +23,7 @@ const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://feliglot.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
+  verification: { other: { "msvalidate.01": "86458ACC65973CBD6F04AAC984E27D05" } },
   title: { default: "Feliglot — Learn any language, from the one you speak", template: "%s · Feliglot" },
   description: `Free five-minute lessons in ${LANGUAGES.length} languages. Hear every phrase, practise with flashcards, speak and type your answers, and review just before you'd forget — from the language you already speak.`,
   applicationName: "Feliglot",
