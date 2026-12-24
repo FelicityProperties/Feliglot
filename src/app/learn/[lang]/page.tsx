@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const l = getLanguage(lang);
   if (!l) return {};
   return {
+    alternates: { canonical: `/learn/${l.code}` },
     title: `Learn ${l.name}`,
     description: `Learn ${l.name} (${l.nativeName}) free: ${CONCEPTS.length} everyday phrases in ${UNITS.length} five-minute lessons, with audio, flashcards, speaking practice and reviews.`,
   };

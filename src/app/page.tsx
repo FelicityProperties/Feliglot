@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Brain, Flame, Headphones, Languages, Mic } from "lucide-react";
 import Feli from "@/components/Feli";
@@ -5,6 +6,8 @@ import LanguagePicker from "@/components/LanguagePicker";
 import T from "@/components/T";
 import { CONCEPTS, UNITS } from "@/lib/curriculum";
 import { LANGUAGES } from "@/lib/languages";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const HELLO: { t: string; l: string; rtl?: boolean; pos: string; delay: string }[] = [
   { t: "Hola", l: "es", pos: "top-[6%] left-[6%]", delay: "0s" },
