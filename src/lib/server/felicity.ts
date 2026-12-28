@@ -119,17 +119,23 @@ SELECT to_char(now() AT TIME ZONE 'Asia/Dubai', 'YYYY-MM-DD') AS today,
 
 export type VisitsRow = { today: string; now: number; since: string | null; days: { day: string; visitors: number; views: number }[] };
 
+/**
+ * Taps on WhatsApp, phone and email links, which our other sites count: null = not counted here, never a zero. The app has
+ * no WhatsApp button and no phone number; its one email link is the contact at the end of the privacy policy.
+ */
+const NOT_COUNTED = { whatsapp: null, call: null, email: null };
+
 /** The row of VISITS_SQL as the answer; a day without page views is a zero. */
 export function visitsBody(row: VisitsRow, onlyNow: boolean, at = new Date()) {
   const by = new Map(row.days.map((d) => [d.day, d]));
-  const on = (day: string) => ({ visitors: by.get(day)?.visitors ?? 0, views: by.get(day)?.views ?? 0 });
+  const on = (day: string) => ({ visitors: by.get(day)?.visitors ?? 0, views: by.get(day)?.views ?? 0, ...NOT_COUNTED });
   const live = { at: at.toISOString(), now: row.now, today: on(row.today) };
   if (onlyNow) return live;
   const days = Array.from({ length: DAYS }, (_, i) => {
     const day = new Date(Date.parse(row.today) - (DAYS - 1 - i) * 86_400_000).toISOString().slice(0, 10);
     return { day, ...on(day) };
   });
-  return { at: live.at, since: row.since, now: live.now, today: live.today, days };
+  return { at: live.at, since: row.since, now: live.now, today: live.today, days, clicks: NOT_COUNTED };
 }
 
 const HEADERS = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex, nofollow" };

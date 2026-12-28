@@ -17,6 +17,9 @@ function token(claims = {}, { key = vercel.privateKey, head = {} } = {}) {
   return `${text}.${sign("RSA-SHA256", Buffer.from(text), key).toString("base64url")}`;
 }
 
+/** Taps are not counted on this site: null, never 0. */
+const NONE = { whatsapp: null, call: null, email: null };
+
 const ROW = {
   today: "2026-03-01",
   now: 2,
@@ -46,14 +49,15 @@ test("the private site gets now, today and thirty days, with zeros for quiet day
   assert.match(r.headers.get("x-robots-tag"), /noindex/);
   assert.deepEqual(r.reads, [30]);
   const body = JSON.parse(r.text);
-  assert.deepEqual(Object.keys(body), ["at", "since", "now", "today", "days"]);
-  assert.deepEqual([body.since, body.now, body.today], ["2025-12-31", 2, { visitors: 3, views: 5 }]);
+  assert.deepEqual(Object.keys(body), ["at", "since", "now", "today", "days", "clicks"]);
+  assert.deepEqual([body.since, body.now, body.today], ["2025-12-31", 2, { visitors: 3, views: 5, ...NONE }]);
+  assert.deepEqual(body.clicks, NONE);
   assert.equal(body.days.length, 30);
-  assert.deepEqual(body.days[0], { day: "2026-01-31", visitors: 0, views: 0 });
+  assert.deepEqual(body.days[0], { day: "2026-01-31", visitors: 0, views: 0, ...NONE });
   assert.deepEqual(body.days.slice(-3), [
-    { day: "2026-02-27", visitors: 1, views: 4 },
-    { day: "2026-02-28", visitors: 0, views: 0 },
-    { day: "2026-03-01", visitors: 3, views: 5 },
+    { day: "2026-02-27", visitors: 1, views: 4, ...NONE },
+    { day: "2026-02-28", visitors: 0, views: 0, ...NONE },
+    { day: "2026-03-01", visitors: 3, views: 5, ...NONE },
   ]);
   assert.equal(visitsBody({ today: "2026-03-01", now: 0, since: null, days: [] }, false).since, null);
 });
