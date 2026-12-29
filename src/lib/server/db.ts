@@ -7,12 +7,25 @@ const url = process.env.DATABASE_URL ?? process.env.POSTGRES_URL;
 
 export const accountsEnabled = Boolean(url);
 
+// Pin the certificate-verifying behavior pg currently gives these legacy
+// SSL modes, so upgrading pg cannot quietly weaken TLS. Preserve explicitly
+// requested libpq compatibility and other connection-string options.
+function verifiedTls(connectionString: string): string {
+  const parsed = new URL(connectionString);
+  if (parsed.searchParams.get("uselibpqcompat") !== "true" &&
+      ["prefer", "require", "verify-ca"].includes(parsed.searchParams.get("sslmode") ?? "")) {
+    parsed.searchParams.set("sslmode", "verify-full");
+    return parsed.toString();
+  }
+  return connectionString;
+}
+
 // One small pool per server instance, reused across requests.
 const g = globalThis as unknown as { __fgPool?: Pool; __fgSchema?: Promise<void>; __fgSchemaVersion?: number };
 
 function pool(): Pool {
   if (!url) throw new Error("No database configured");
-  g.__fgPool ??= new Pool({ connectionString: url, max: 3, idleTimeoutMillis: 10_000 });
+  g.__fgPool ??= new Pool({ connectionString: verifiedTls(url), max: 3, idleTimeoutMillis: 10_000 });
   return g.__fgPool;
 }
 
